@@ -42,13 +42,6 @@ const heroSlides = [
   { image: 'https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1920&q=80' },
 ];
 
-const stats = [
-  { number: '10M+',   label: 'Verified Users' },
-  { number: '99.9%',  label: 'Scan Accuracy' },
-  { number: '5,000+', label: 'Live Events' },
-  { number: '1,200+', label: 'Partner Venues' },
-];
-
 const steps = [
   {
     num: '01',
